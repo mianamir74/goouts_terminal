@@ -1,0 +1,42 @@
+name: goouts_terminal
+description: GoOuts Terminal. Locked down order device for kitchens and counters.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  goouts_partner_core:
+    path: ../packages/goouts_partner_core
+  firebase_core: ^4.11.0
+  cloud_firestore: ^6.6.0
+  firebase_auth: ^6.5.4
+  provider: ^6.1.2
+  intl: ^0.19.0
+  # Carried over from merchant_terminal, missed on the first split.
+  # ^4.3.0 not ^4.4.0. The original merchant_terminal pubspec said 4.4.0,
+  # which does not exist on pub.dev. It never surfaced because that project
+  # had no platform folders and pub get had never been run against it.
+  bluetooth_print: ^4.3.0        # thermal receipt printer, device only
+  qr_flutter: ^4.1.0             # pickup code shown to the driver
+  audioplayers: ^6.0.0           # audible alert on a new order
+  firebase_messaging: ^16.0.0
+  firebase_storage: ^13.0.0
+  cloud_functions: ^6.3.3
+  shared_preferences: ^2.3.2
+  google_fonts: ^8.1.0
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
