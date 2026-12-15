@@ -1,0 +1,27 @@
+name: goouts_partner_core
+description: Shared models, services and theme for GoOuts Terminal and GoOuts Partner.
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cloud_firestore: ^6.6.0
+  firebase_auth: ^6.5.4
+  firebase_core: ^4.11.0
+  # Added for setMerchantOnlineStatus/setPartnerModePin/verifyPartnerModePin
+  # — see auth_service.dart's setOnlineStatus/setBusyMode and
+  # partner_shell.dart's PIN gate. Same version already used by goouts_host
+  # and goouts_app.
+  cloud_functions: ^6.3.3
+  provider: ^6.1.2
+  # Carried over from merchant_terminal. Missed on the first split, caught by
+  # flutter analyze: order_model needs Color, auth_service needs
+  # SharedPreferences, menu_service needs Storage, order_service plays an
+  # alert sound on a new order.
+  shared_preferences: ^2.3.2
+  firebase_storage: ^13.0.0
+  audioplayers: ^6.0.0

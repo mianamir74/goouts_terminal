@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   goouts_partner_core:
-    path: ../packages/goouts_partner_core
+    path: packages/goouts_partner_core
   firebase_core: ^4.11.0
   cloud_firestore: ^6.6.0
   firebase_auth: ^6.5.4
